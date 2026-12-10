@@ -66,7 +66,7 @@ A small, manually curated job-discovery platform. The public UI will show publis
 - then run the fastapi server and streamlit server
 
 - streamlit server
-- ```bash
+```bash
 streamlit run public_app.py
 ```
 - fastapi
