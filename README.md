@@ -56,27 +56,20 @@ A small, manually curated job-discovery platform. The public UI will show publis
    pytest
    ```
 
-## Important design decisions
+## Database config
+1. Add the PostgreSQL database URL in .env.example and save as .env
+## Running the project
+- activate the env
+```bash
+.venv\Scripts\activate.bat
+   ```
+- then run the fastapi server and streamlit server
 
-- `companies.logo_url` stores a URL or path to a logo. We are not storing binary image data in PostgreSQL.
-- `jobs.posted_at` means the original posting date from the external site. `created_at` means when the record was added to this platform.
-- `jobs.is_published` is a simple admin-controlled visibility flag; there is no complex approval lifecycle.
-- When a job is removed, the application should archive a full snapshot and delete the live job in one database transaction. The archive table is intentionally not connected to the live job through a cascading foreign key, so archived history remains available.
-- The database schema is a foundation. The archive-copy-and-delete service and admin UI will be implemented in later steps.
-
-
-
-running the project
--activate the env
-penv\Scripts\activate.bat 
-then run the fastapi server the the streamlit server
-
-streamlit server
+- streamlit server
+- ```bash
 streamlit run public_app.py
-
-fastapi
+```
+- fastapi
+```bash
 uvicorn app.main:app --reload
-
-
-
-go through the job_map_platform_complete_documentation.md which contains complete details about the project files , and before comiting any changes to the project file we will go throught some changes to the proejct, and plan for the next step and design for the 
+```
