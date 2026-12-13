@@ -1,16 +1,6 @@
-# Job Map Platform — Phase 1
+# Job Map Platform 
 
 A small, manually curated job-discovery platform. The public UI will show published jobs on a map and link to the original external posting/application page. It is not an applicant-tracking or recruitment-processing system.
-
-## Phase 1 scope
-
-- PostgreSQL schema and SQLAlchemy 2.x models
-- Company logo URL
-- Original external job posting date (`posted_at`) and database timestamps (`created_at`, `updated_at`)
-- Job-to-branch and job-to-tag many-to-many relationships
-- Job source attribution
-- Archive records for removed jobs, including a JSON snapshot of related company, branch, tag, and source information
-- Alembic initial migration and metadata tests
 
 ## Requirements
 
